@@ -1,2 +1,5 @@
-# asha-s
-Digital visiting card — Asha S [cb:298b5053-bbec-479c-ac21-b14d21d8da6c]
+# Asha S — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/asha-s/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
